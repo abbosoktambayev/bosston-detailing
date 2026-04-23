@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BossTon Detailing — Премиум детейлинг в Астане | Рейтинг 4.8</title>
+    <meta name="description" content="BossTon — студия премиум-детейлинга в Астане. Оклейка PPF, полировка, химчистка, керамика, тонирование. Рейтинг 4.8 ★ 245 отзывов. Запишитесь на бесплатный осмотр.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-yellow': '#FACC15',
+                        'brand-yellow-dark': '#EAB308',
+                        'brand-yellow-glow': '#FDE047',
+                        'dark-900': '#0A0A0A',
+                        'dark-800': '#111111',
+                        'dark-700': '#1A1A1A',
+                        'dark-600': '#222222',
+                        'dark-500': '#2A2A2A',
+                        'dark-400': '#333333',
+                        'dark-300': '#555555',
+                    },
+                    fontFamily: {
+                        'display': ['Outfit', 'sans-serif'],
+                        'body': ['Inter', 'sans-serif'],
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-glow': 'pulseGlow 2s ease-in-out infinite',
+                        'slide-up': 'slideUp 0.8s ease-out forwards',
+                        'slide-in-right': 'slideInRight 0.6s ease-out forwards',
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                        'counter': 'counter 2s ease-out forwards',
+                        'shimmer': 'shimmer 3s linear infinite',
+                    },
+                    keyframes: {
+                        float: { '0%, 100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-10px)' } },
+                        pulseGlow: { '0%, 100%': { boxShadow: '0 0 20px rgba(250, 204, 21, 0.3)' }, '50%': { boxShadow: '0 0 40px rgba(250, 204, 21, 0.6)' } },
+                        slideUp: { '0%': { opacity: '0', transform: 'translateY(40px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } },
+                        slideInRight: { '0%': { opacity: '0', transform: 'translateX(-30px)' }, '100%': { opacity: '1', transform: 'translateX(0)' } },
+                        fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+                        shimmer: { '0%': { backgroundPosition: '-200% 0' }, '100%': { backgroundPosition: '200% 0' } },
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0A0A0A;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #0A0A0A; }
+        ::-webkit-scrollbar-thumb { background: #FACC15; border-radius: 3px; }
+
+        /* Hero parallax */
+        .hero-bg {
+            background-image: linear-gradient(180deg, rgba(10,10,10,0.3) 0%, rgba(10,10,10,0.7) 50%, rgba(10,10,10,1) 100%), url('images/hero-car.png');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        @media (max-width: 768px) {
+            .hero-bg { background-attachment: scroll; }
+        }
+
+        /* Yellow line separator */
+        .red-line {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #FACC15, transparent);
+        }
+
+        /* Glass card */
+        .glass-card {
+            background: rgba(26, 26, 26, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(250, 204, 21, 0.1);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-card:hover {
+            border-color: rgba(250, 204, 21, 0.5);
+            background: rgba(26, 26, 26, 0.9);
+            transform: translateY(-8px);
+            box-shadow: 0 20px 60px rgba(250, 204, 21, 0.15);
+        }
+
+        /* Service card image hover */
+        .service-img-wrapper {
+            overflow: hidden;
+            position: relative;
+        }
+        .service-img-wrapper img {
+            transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover .service-img-wrapper img {
+            transform: scale(1.1);
+        }
+        .service-img-wrapper::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, transparent 50%, rgba(10,10,10,0.9) 100%);
+        }
+
+        /* Rating star pulse */
+        .star-rating { color: #FACC15; text-shadow: 0 0 15px rgba(250, 204, 21, 0.5); }
+
+        /* Animated counter */
+        .counter-value {
+            font-variant-numeric: tabular-nums;
+        }
+
+        /* Form glow */
+        .form-glow {
+            box-shadow: 0 0 80px rgba(250, 204, 21, 0.1), inset 0 1px 0 rgba(250, 204, 21, 0.1);
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: #FACC15 !important;
+            box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.15);
+        }
+
+        /* Toast */
+        .toast {
+            transform: translateX(120%);
+            transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .toast.show { transform: translateX(0); }
+
+        /* CTA pulse */
+        .cta-btn {
+            position: relative;
+            overflow: hidden;
+        }
+        .cta-btn::before {
+            content: '';
+            position: absolute;
+            top: 0; left: -100%;
+            width: 100%; height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+            transition: left 0.5s;
+        }
+        .cta-btn:hover::before { left: 100%; }
+
+        /* Floating nav */
+        .nav-scrolled {
+            background: rgba(10, 10, 10, 0.95) !important;
+            backdrop-filter: blur(20px) !important;
+            border-bottom: 1px solid rgba(250, 204, 21, 0.2) !important;
+        }
+
+        /* Intersection observer reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Map card hover */
+        .branch-card {
+            transition: all 0.4s ease;
+        }
+        .branch-card:hover {
+            background: rgba(250, 204, 21, 0.08);
+            border-color: rgba(250, 204, 21, 0.4);
+        }
+        .branch-card:hover .branch-icon {
+            color: #FACC15;
+            transform: scale(1.15);
+        }
+        .branch-icon {
+            transition: all 0.4s ease;
+        }
+
+        /* Shimmer text */
+        .shimmer-text {
+            background: linear-gradient(90deg, #FACC15 0%, #FDE047 25%, #FACC15 50%, #FDE047 75%, #FACC15 100%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: shimmer 3s linear infinite;
+        }
+
+        /* Social button glow */
+        .social-btn {
+            transition: all 0.3s ease;
+        }
+        .social-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(250, 204, 21, 0.3);
+        }
+
+        /* Noise texture overlay */
+        .noise-overlay {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 9999;
+            opacity: 0.015;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        }
+    </style>
+</head>
+<body>
+
+<!-- Noise overlay -->
+<div class="noise-overlay"></div>
+
+<!-- Toast Notification -->
+<div id="toast" class="toast fixed top-6 right-6 z-[100] max-w-sm">
+    <div class="bg-dark-700 border border-brand-yellow/30 rounded-2xl p-5 shadow-2xl flex items-start gap-4">
+        <div class="w-10 h-10 rounded-full bg-brand-yellow/20 flex items-center justify-center flex-shrink-0 mt-0.5">
+            <i class="fa-solid fa-check text-brand-yellow"></i>
+        </div>
+        <div>
+            <p class="font-display font-bold text-white text-sm">Заявка принята!</p>
+            <p class="text-gray-400 text-xs mt-1">Мы свяжемся с вами в течение 15 минут</p>
+        </div>
+        <button onclick="hideToast()" class="text-gray-500 hover:text-white transition ml-2 mt-0.5">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+</div>
+
+<!-- ==================== HEADER ==================== -->
+<header id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-500 bg-transparent border-b border-transparent">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16 md:h-20">
+            <!-- Logo -->
+            <a href="#" class="flex items-center gap-2 group">
+                <div class="w-8 h-8 md:w-10 md:h-10 bg-brand-yellow rounded-lg flex items-center justify-center transform group-hover:rotate-12 transition-transform duration-300">
+                    <span class="font-display font-black text-dark-900 text-sm md:text-base">B</span>
+                </div>
+                <div class="hidden sm:block">
+                    <span class="font-display font-bold text-white text-base md:text-lg tracking-wide">BOSSTON</span>
+                    <span class="font-display font-light text-gray-400 text-base md:text-lg tracking-widest ml-1">DETAILING</span>
+                </div>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex items-center gap-8">
+                <a href="#services" class="text-sm text-gray-300 hover:text-brand-yellow transition-colors duration-300 font-medium tracking-wide uppercase">Услуги</a>
+                <a href="#reviews" class="text-sm text-gray-300 hover:text-brand-yellow transition-colors duration-300 font-medium tracking-wide uppercase">Отзывы</a>
+                <a href="#contacts" class="text-sm text-gray-300 hover:text-brand-yellow transition-colors duration-300 font-medium tracking-wide uppercase">Контакты</a>
+                <a href="#booking-form" class="cta-btn bg-brand-yellow hover:bg-brand-yellow-dark text-dark-900 text-sm font-semibold px-6 py-2.5 rounded-full transition-all duration-300 animate-pulse-glow">
+                    Оставить заявку
+                </a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="md:hidden text-white text-xl p-2" aria-label="Открыть меню">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div id="mobile-menu" class="md:hidden hidden bg-dark-900/98 backdrop-blur-xl border-t border-dark-600">
+        <div class="px-6 py-6 space-y-4">
+            <a href="#services" class="block text-gray-300 hover:text-brand-yellow transition font-medium py-2 mobile-link">Услуги</a>
+            <a href="#reviews" class="block text-gray-300 hover:text-brand-yellow transition font-medium py-2 mobile-link">Отзывы</a>
+            <a href="#contacts" class="block text-gray-300 hover:text-brand-yellow transition font-medium py-2 mobile-link">Контакты</a>
+            <a href="#booking-form" class="cta-btn block text-center bg-brand-yellow hover:bg-brand-yellow-dark text-dark-900 font-semibold px-6 py-3 rounded-full transition-all mt-4 mobile-link">
+                Оставить заявку
+            </a>
+        </div>
+    </div>
+</header>
+
+
+<!-- ==================== HERO SECTION ==================== -->
+<section class="hero-bg relative min-h-screen flex items-center justify-center">
+    <!-- Yellow accent lines -->
+    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-brand-yellow to-transparent opacity-60"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 md:py-40 text-center">
+        <!-- Badge -->
+        <div class="inline-flex items-center gap-2 bg-dark-700/60 backdrop-blur-md border border-dark-500 rounded-full px-5 py-2 mb-8 animate-fade-in">
+            <div class="flex gap-0.5">
+                <i class="fa-solid fa-star text-brand-yellow text-xs"></i>
+                <i class="fa-solid fa-star text-brand-yellow text-xs"></i>
+                <i class="fa-solid fa-star text-brand-yellow text-xs"></i>
+                <i class="fa-solid fa-star text-brand-yellow text-xs"></i>
+                <i class="fa-solid fa-star text-brand-yellow text-xs"></i>
+            </div>
+            <span class="text-gray-300 text-xs font-medium">4.8 — 245 отзывов на 2GIS</span>
+        </div>
+
+        <!-- Main heading -->
+        <h1 class="font-display font-black text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl leading-tight mb-6 animate-slide-up">
+            Безупречный вид<br>
+            <span class="shimmer-text">вашего авто.</span><br>
+            <span class="text-gray-500">Без компромиссов.</span>
+        </h1>
+
+        <p class="text-gray-400 text-base sm:text-lg md:text-xl max-w-2xl mx-auto mb-10 font-light leading-relaxed animate-fade-in" style="animation-delay: 0.3s;">
+            Премиум-детейлинг в Астане. Защитим, восстановим и преобразим ваш автомобиль с гарантией результата.
+        </p>
+
+        <!-- CTA buttons -->
+        <div class="flex flex-col sm:flex-row gap-4 justify-center items-center animate-fade-in" style="animation-delay: 0.6s;">
+            <a href="#booking-form" class="cta-btn group bg-brand-yellow hover:bg-brand-yellow-dark text-dark-900 font-display font-bold text-base px-10 py-4 rounded-full transition-all duration-300 shadow-lg shadow-brand-yellow/25 hover:shadow-brand-yellow/40 flex items-center gap-3">
+                <span>Записаться</span>
+                <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+            </a>
+            <a href="https://www.instagram.com/bosston.kz/" target="_blank" class="group bg-dark-700/60 backdrop-blur-md hover:bg-dark-600 text-white font-display font-semibold text-base px-8 py-4 rounded-full border border-dark-500 hover:border-brand-yellow/30 transition-all duration-300 flex items-center gap-3">
+                <i class="fa-brands fa-instagram text-lg group-hover:text-brand-yellow transition-colors"></i>
+                <span>Наш Instagram</span>
+            </a>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-float">
+            <div class="w-6 h-10 rounded-full border-2 border-gray-600 flex justify-center pt-2">
+                <div class="w-1 h-2 bg-brand-yellow rounded-full animate-bounce"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ==================== SERVICES ==================== -->
+<section id="services" class="relative py-20 md:py-32 bg-dark-900">
+    <div class="red-line mb-20"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section header -->
+        <div class="text-center mb-16 reveal">
+            <span class="text-brand-yellow font-display font-semibold text-sm tracking-[0.3em] uppercase mb-4 block">Наши услуги</span>
+            <h2 class="font-display font-black text-3xl sm:text-4xl md:text-5xl text-white mb-4">
+                Полный спектр <span class="shimmer-text">детейлинга</span>
+            </h2>
+            <p class="text-gray-500 text-base md:text-lg max-w-xl mx-auto font-light">
+                Каждая услуга — это не просто процедура, а комплексный подход к защите и преображению вашего авто.
+            </p>
+        </div>
+
+        <!-- Service grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+            <!-- Card 1: PPF Film -->
+            <div class="glass-card rounded-2xl overflow-hidden group reveal" style="transition-delay: 0.1s;">
+                <div class="service-img-wrapper h-48 relative">
+                    <img src="images/ppf-service.png" alt="Оклейка защитной плёнкой" class="w-full h-full object-cover">
+                    <div class="absolute top-4 right-4 z-10 bg-brand-yellow/90 backdrop-blur-sm text-dark-900 text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                        Хит
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="w-12 h-12 rounded-xl bg-brand-yellow/10 flex items-center justify-center mb-4 group-hover:bg-brand-yellow/20 transition-colors">
+                        <i class="fa-solid fa-layer-group text-brand-yellow text-xl"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Оклейка защитной плёнкой</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        Полиуретановая плёнка PPF. Невидимая броня от сколов, царапин и реагентов. Люкс-пакет доступен.
+                    </p>
+                    <div class="mt-4 pt-4 border-t border-dark-500 flex items-center justify-between">
+                        <span class="text-brand-yellow font-display font-bold text-sm">от 350 000 ₸</span>
+                        <i class="fa-solid fa-arrow-right text-gray-600 group-hover:text-brand-yellow group-hover:translate-x-1 transition-all text-sm"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: Polishing -->
+            <div class="glass-card rounded-2xl overflow-hidden group reveal" style="transition-delay: 0.2s;">
+                <div class="service-img-wrapper h-48 relative bg-dark-600">
+                    <div class="absolute inset-0 flex items-center justify-center z-10">
+                        <i class="fa-solid fa-wand-magic-sparkles text-brand-yellow/30 text-7xl"></i>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="w-12 h-12 rounded-xl bg-brand-yellow/10 flex items-center justify-center mb-4 group-hover:bg-brand-yellow/20 transition-colors">
+                        <i class="fa-solid fa-wand-magic-sparkles text-brand-yellow text-xl"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Полировка кузова</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        Абразивная и финишная полировка. Убираем голограммы, паутинку и мелкие царапины.
+                    </p>
+                    <div class="mt-4 pt-4 border-t border-dark-500 flex items-center justify-between">
+                        <span class="text-brand-yellow font-display font-bold text-sm">от 80 000 ₸</span>
+                        <i class="fa-solid fa-arrow-right text-gray-600 group-hover:text-brand-yellow group-hover:translate-x-1 transition-all text-sm"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: Chemical cleaning -->
+            <div class="glass-card rounded-2xl overflow-hidden group reveal" style="transition-delay: 0.3s;">
+                <div class="service-img-wrapper h-48 relative bg-dark-600">
+                    <div class="absolute inset-0 flex items-center justify-center z-10">
+                        <i class="fa-solid fa-spray-can-sparkles text-brand-yellow/30 text-7xl"></i>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="w-12 h-12 rounded-xl bg-brand-yellow/10 flex items-center justify-center mb-4 group-hover:bg-brand-yellow/20 transition-colors">
+                        <i class="fa-solid fa-spray-can-sparkles text-brand-yellow text-xl"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Химчистка салона</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        Глубокая чистка салона с обработкой паром. Кожа, алькантара, потолок — как из салона.
+                    </p>
+                    <div class="mt-4 pt-4 border-t border-dark-500 flex items-center justify-between">
+                        <span class="text-brand-yellow font-display font-bold text-sm">от 45 000 ₸</span>
+                        <i class="fa-solid fa-arrow-right text-gray-600 group-hover:text-brand-yellow group-hover:translate-x-1 transition-all text-sm"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4: Tinting & Ceramic -->
+            <div class="glass-card rounded-2xl overflow-hidden group reveal" style="transition-delay: 0.4s;">
+                <div class="service-img-wrapper h-48 relative">
+                    <img src="images/ceramic-coating.png" alt="Тонирование и керамика" class="w-full h-full object-cover">
+                    <div class="absolute top-4 right-4 z-10 bg-white/10 backdrop-blur-sm text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                        Премиум
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="w-12 h-12 rounded-xl bg-brand-yellow/10 flex items-center justify-center mb-4 group-hover:bg-brand-yellow/20 transition-colors">
+                        <i class="fa-solid fa-shield-halved text-brand-yellow text-xl"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-white mb-2">Керамика и тонирование</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        Нанокерамические покрытия Ceramic Pro, тонирование задней полусферы. Защита и стиль.
+                    </p>
+                    <div class="mt-4 pt-4 border-t border-dark-500 flex items-center justify-between">
+                        <span class="text-brand-yellow font-display font-bold text-sm">от 100 000 ₸</span>
+                        <i class="fa-solid fa-arrow-right text-gray-600 group-hover:text-brand-yellow group-hover:translate-x-1 transition-all text-sm"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ==================== SOCIAL PROOF / STATS ==================== -->
+<section id="reviews" class="relative py-20 md:py-32 bg-dark-800 overflow-hidden">
+    <!-- Background accent -->
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-brand-yellow/5 rounded-full blur-[120px] pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center mb-16 reveal">
+            <span class="text-brand-yellow font-display font-semibold text-sm tracking-[0.3em] uppercase mb-4 block">Доверие</span>
+            <h2 class="font-display font-black text-3xl sm:text-4xl md:text-5xl text-white">
+                Цифры говорят <span class="shimmer-text">за нас</span>
+            </h2>
+        </div>
+
+        <!-- Stats grid -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 mb-16 reveal">
+            <!-- Rating -->
+            <div class="glass-card rounded-2xl p-6 md:p-8 text-center">
+                <div class="star-rating text-3xl md:text-4xl mb-2">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="font-display font-black text-5xl md:text-6xl text-white counter-value" data-target="4.8">4.8</div>
+                <p class="text-gray-500 text-sm mt-2 font-medium">Рейтинг на 2GIS</p>
+            </div>
+
+            <!-- Reviews -->
+            <div class="glass-card rounded-2xl p-6 md:p-8 text-center">
+                <div class="w-14 h-14 rounded-full bg-brand-yellow/10 flex items-center justify-center mx-auto mb-3">
+                    <i class="fa-solid fa-comments text-brand-yellow text-2xl"></i>
+                </div>
+                <div class="font-display font-black text-5xl md:text-6xl text-white counter-value" data-target="245">0</div>
+                <p class="text-gray-500 text-sm mt-2 font-medium">Отзывов клиентов</p>
+            </div>
+
+            <!-- Cars -->
+            <div class="glass-card rounded-2xl p-6 md:p-8 text-center">
+                <div class="w-14 h-14 rounded-full bg-brand-yellow/10 flex items-center justify-center mx-auto mb-3">
+                    <i class="fa-solid fa-car text-brand-yellow text-2xl"></i>
+                </div>
+                <div class="font-display font-black text-5xl md:text-6xl text-white counter-value" data-target="2500">0</div>
+                <p class="text-gray-500 text-sm mt-2 font-medium">Обработанных авто</p>
+            </div>
+
+            <!-- Branches -->
+            <div class="glass-card rounded-2xl p-6 md:p-8 text-center">
+                <div class="w-14 h-14 rounded-full bg-brand-yellow/10 flex items-center justify-center mx-auto mb-3">
+                    <i class="fa-solid fa-location-dot text-brand-yellow text-2xl"></i>
+                </div>
+                <div class="font-display font-black text-5xl md:text-6xl text-white counter-value" data-target="1">0</div>
+                <p class="text-gray-500 text-sm mt-2 font-medium">Филиал в Астане</p>
+            </div>
+        </div>
+
+        <!-- Testimonial quotes (Real reviews from 2GIS) -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
+            <!-- Review 1: Айганым К. -->
+            <div class="glass-card rounded-2xl p-6">
+                <div class="flex gap-1 mb-3">
+                    <i class="fa-solid fa-star text-brand-yellow text-sm"></i>
+                    <i class="fa-solid fa-star text-brand-yellow text-sm"></i>
+                    <i class="fa-solid fa-star text-brand-yellow text-sm"></i>
+                    <i class="fa-solid fa-star text-brand-yellow text-sm"></i>
+                    <i class="fa-solid fa-star text-brand-yellow text-sm"></i>
+                </div>
+                <p class="text-gray-300 text-sm leading-relaxed mb-4 italic">
+                    «Приехали по рекомендации и не пожалели! Юра — настоящий профессионал, всё объяснил, подобрал оптимальный вариант. В помещении чисто, работают аккуратно. Общение приятное, результат отличный!»
+                </p>
+                <div class="flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-full bg-brand-yellow/20 flex items-center justify-center">
+                        <span class="font-display font-bold text-brand-yellow text-sm">А</span>
+                    </div>
+                    <div>
+                        <p class="text-white text-sm font-medium">Айганым К.</p>
+                        <p class="text-gray-600 text-xs">Toyota Camry 75</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review 2: Аскар Жданов -->
+            <div class="glass-card rounded-2xl p-6">
+                <div class="flex gap-1 mb-3">
+                    <i class="fa-solid fa-star text-brand-yellow text-sm"></i>
+                    <i class="fa-solid fa-star text-brand-yellow text-sm"></i>
+                    <i class="fa-solid fa-star text-brand-yellow text-sm"></i>
+                    <i class="fa-solid fa-star text-brand-yellow text-sm"></i>
+                    <i class="fa-solid fa-star text-brand-yellow text-sm"></i>
+                </div>
+                <p class="text-gray-300 text-sm leading-relaxed mb-4 italic">
+                    «Делал комплекс работ на SantaFe — доволен на 100%. Юрий, как всегда, доволен твоим подходом! Ребята сделали быстро и чётко, машина выглядит как новая. Рекомендую всем!»
+                </p>
+                <div class="flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-full bg-brand-yellow/20 flex items-center justify-center">
+                        <span class="font-display font-bold text-brand-yellow text-sm">А</span>
+                    </div>
+                    <div>
+                        <p class="text-white text-sm font-medium">Аскар Жданов</p>
+                        <p class="text-gray-600 text-xs">Hyundai SantaFe</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review 3: Постоянный клиент -->
+            <div class="glass-card rounded-2xl p-6">
+                <div class="flex gap-1 mb-3">
+                    <i class="fa-solid fa-star text-brand-yellow text-sm"></i>
+                    <i class="fa-solid fa-star text-brand-yellow text-sm"></i>
+                    <i class="fa-solid fa-star text-brand-yellow text-sm"></i>
+                    <i class="fa-solid fa-star text-brand-yellow text-sm"></i>
+                    <i class="fa-solid fa-star text-brand-yellow text-sm"></i>
+                </div>
+                <p class="text-gray-300 text-sm leading-relaxed mb-4 italic">
+                    «Юрий, рахмет тебе! Оставляю автомобиль и ухожу уверенно, что всё будет выполнено как положено, а то и лучше. Моют хорошо, сделали качественно — машина как из салона. Красавчик!»
+                </p>
+                <div class="flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-full bg-brand-yellow/20 flex items-center justify-center">
+                        <span class="font-display font-bold text-brand-yellow text-sm">Д</span>
+                    </div>
+                    <div>
+                        <p class="text-white text-sm font-medium">Дамир Н.</p>
+                        <p class="text-gray-600 text-xs">BMW X5</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ==================== BOOKING FORM ==================== -->
+<section id="booking" class="relative py-20 md:py-32 bg-dark-900">
+    <div class="red-line mb-20"></div>
+
+    <!-- Background glow -->
+    <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-brand-yellow/5 rounded-full blur-[150px] pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+
+            <!-- Left: Text -->
+            <div class="reveal">
+                <span class="text-brand-yellow font-display font-semibold text-sm tracking-[0.3em] uppercase mb-4 block">Запись</span>
+                <h2 class="font-display font-black text-3xl sm:text-4xl md:text-5xl text-white mb-6 leading-tight">
+                    Запишитесь на<br>
+                    <span class="shimmer-text">бесплатный осмотр</span>
+                </h2>
+                <p class="text-gray-400 text-base md:text-lg leading-relaxed mb-8">
+                    Мастер проведёт диагностику лакокрасочного покрытия, подберёт оптимальную услугу и рассчитает точную стоимость. Без обязательств.
+                </p>
+
+                <!-- Benefits -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-xl bg-brand-yellow/10 flex items-center justify-center flex-shrink-0">
+                            <i class="fa-solid fa-clock text-brand-yellow"></i>
+                        </div>
+                        <div>
+                            <p class="text-white font-medium text-sm">Ответим за 15 минут</p>
+                            <p class="text-gray-500 text-xs">Менеджер свяжется с вами в рабочее время</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-xl bg-brand-yellow/10 flex items-center justify-center flex-shrink-0">
+                            <i class="fa-solid fa-microscope text-brand-yellow"></i>
+                        </div>
+                        <div>
+                            <p class="text-white font-medium text-sm">Бесплатная диагностика</p>
+                            <p class="text-gray-500 text-xs">Замер толщины ЛКП толщиномером</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-xl bg-brand-yellow/10 flex items-center justify-center flex-shrink-0">
+                            <i class="fa-solid fa-tag text-brand-yellow"></i>
+                        </div>
+                        <div>
+                            <p class="text-white font-medium text-sm">Фиксированная цена</p>
+                            <p class="text-gray-500 text-xs">Без скрытых доплат и навязанных услуг</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Form -->
+            <div class="reveal" style="transition-delay: 0.2s;">
+                <form id="booking-form" class="glass-card form-glow rounded-3xl p-8 md:p-10">
+                    <h3 class="font-display font-bold text-xl text-white mb-6 flex items-center gap-3">
+                        <div class="w-8 h-8 rounded-lg bg-brand-yellow flex items-center justify-center">
+                            <i class="fa-solid fa-calendar-check text-dark-900 text-sm"></i>
+                        </div>
+                        Забронировать время
+                    </h3>
+
+                    <!-- Name -->
+                    <div class="mb-5">
+                        <label for="client-name" class="block text-gray-400 text-sm font-medium mb-2">Ваше имя</label>
+                        <input
+                            type="text"
+                            id="client-name"
+                            name="name"
+                            required
+                            placeholder="Например, Арман"
+                            class="w-full bg-dark-700 border border-dark-500 rounded-xl px-5 py-3.5 text-white placeholder-dark-300 text-sm transition-all duration-300"
+                        >
+                    </div>
+
+                    <!-- Phone -->
+                    <div class="mb-5">
+                        <label for="client-phone" class="block text-gray-400 text-sm font-medium mb-2">Номер телефона</label>
+                        <input
+                            type="tel"
+                            id="client-phone"
+                            name="phone"
+                            required
+                            placeholder="+7 (7XX) XXX-XX-XX"
+                            class="w-full bg-dark-700 border border-dark-500 rounded-xl px-5 py-3.5 text-white placeholder-dark-300 text-sm transition-all duration-300"
+                        >
+                    </div>
+
+                    <!-- Car brand -->
+                    <div class="mb-8">
+                        <label for="client-car" class="block text-gray-400 text-sm font-medium mb-2">Марка авто</label>
+                        <input
+                            type="text"
+                            id="client-car"
+                            name="car"
+                            required
+                            placeholder="Например, Toyota Camry 70"
+                            class="w-full bg-dark-700 border border-dark-500 rounded-xl px-5 py-3.5 text-white placeholder-dark-300 text-sm transition-all duration-300"
+                        >
+                    </div>
+
+                    <!-- Submit -->
+                    <button
+                        type="submit"
+                        id="submit-btn"
+                        class="cta-btn w-full bg-brand-yellow hover:bg-brand-yellow-dark text-dark-900 font-display font-bold text-base py-4 rounded-xl transition-all duration-300 shadow-lg shadow-brand-yellow/25 hover:shadow-brand-yellow/40 flex items-center justify-center gap-3"
+                    >
+                        <i class="fa-solid fa-paper-plane"></i>
+                        <span>Забронировать время</span>
+                    </button>
+
+                    <p class="text-gray-600 text-xs text-center mt-4">
+                        Нажимая кнопку, вы соглашаетесь с обработкой персональных данных
+                    </p>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ==================== BRANCHES / CONTACTS ==================== -->
+<section id="contacts" class="relative py-20 md:py-32 bg-dark-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16 reveal">
+            <span class="text-brand-yellow font-display font-semibold text-sm tracking-[0.3em] uppercase mb-4 block">Контакты</span>
+            <h2 class="font-display font-black text-3xl sm:text-4xl md:text-5xl text-white mb-4">
+                Наш филиал <span class="shimmer-text">в Астане</span>
+            </h2>
+            <p class="text-gray-500 text-base md:text-lg max-w-xl mx-auto font-light">
+                Приезжайте — мы всегда рады вас видеть.
+            </p>
+        </div>
+
+        <!-- Branch card (single) -->
+        <div class="max-w-lg mx-auto mb-16 reveal">
+            <div class="branch-card glass-card rounded-2xl p-8 md:p-10 border border-dark-500">
+                <div class="w-14 h-14 rounded-2xl bg-brand-yellow/10 flex items-center justify-center mb-5">
+                    <i class="branch-icon fa-solid fa-location-dot text-brand-yellow text-2xl"></i>
+                </div>
+                <h3 class="font-display font-bold text-lg text-white mb-2">BossTon Detailing</h3>
+                <p class="text-gray-400 text-sm leading-relaxed mb-4">
+                    ул. Бухар жырау, 31<br>
+                    Есиль район, Астана
+                </p>
+                <div class="space-y-3">
+                    <div class="flex items-center gap-2 text-gray-500 text-sm">
+                        <i class="fa-regular fa-clock text-brand-yellow text-xs"></i>
+                        <span>10:00 — 20:00, без выходных</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-500 text-sm">
+                        <i class="fa-solid fa-phone text-brand-yellow text-xs"></i>
+                        <a href="tel:+77028079977" class="hover:text-brand-yellow transition">+7 (702) 807-99-77</a>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-500 text-sm">
+                        <i class="fa-solid fa-envelope text-brand-yellow text-xs"></i>
+                        <a href="mailto:faizulin_raul@mail.ru" class="hover:text-brand-yellow transition">faizulin_raul@mail.ru</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Social links -->
+        <div class="text-center reveal">
+            <p class="text-gray-500 text-sm font-medium mb-6 uppercase tracking-wider">Мы в соцсетях</p>
+            <div class="flex justify-center gap-4">
+                <a href="https://www.instagram.com/bosston.kz/" target="_blank" class="social-btn flex items-center gap-3 bg-gradient-to-r from-[#833AB4] via-[#FD1D1D] to-[#F77737] text-white font-semibold text-sm px-6 py-3 rounded-full">
+                    <i class="fa-brands fa-instagram text-lg"></i>
+                    <span>Instagram</span>
+                </a>
+                <a href="https://wa.me/77028079977" target="_blank" class="social-btn flex items-center gap-3 bg-[#25D366]/10 hover:bg-[#25D366]/20 text-[#25D366] font-semibold text-sm px-6 py-3 rounded-full border border-[#25D366]/20">
+                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                    <span>WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="bg-dark-900 border-t border-dark-700 pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+            <!-- Brand -->
+            <div class="md:col-span-1">
+                <a href="#" class="flex items-center gap-2 mb-4">
+                    <div class="w-10 h-10 bg-brand-yellow rounded-lg flex items-center justify-center">
+                        <span class="font-display font-black text-dark-900">B</span>
+                    </div>
+                    <div>
+                        <span class="font-display font-bold text-white text-lg tracking-wide">BOSSTON</span>
+                    </div>
+                </a>
+                <p class="text-gray-500 text-sm leading-relaxed">
+                    Студия премиум-детейлинга в Астане. Защита, восстановление и преображение вашего авто.
+                </p>
+            </div>
+
+            <!-- Quick links -->
+            <div>
+                <h4 class="font-display font-bold text-white text-sm mb-4 uppercase tracking-wider">Навигация</h4>
+                <ul class="space-y-3">
+                    <li><a href="#services" class="text-gray-500 hover:text-brand-yellow text-sm transition">Услуги</a></li>
+                    <li><a href="#reviews" class="text-gray-500 hover:text-brand-yellow text-sm transition">Отзывы</a></li>
+                    <li><a href="#booking-form" class="text-gray-500 hover:text-brand-yellow text-sm transition">Запись</a></li>
+                    <li><a href="#contacts" class="text-gray-500 hover:text-brand-yellow text-sm transition">Контакты</a></li>
+                </ul>
+            </div>
+
+            <!-- Services -->
+            <div>
+                <h4 class="font-display font-bold text-white text-sm mb-4 uppercase tracking-wider">Услуги</h4>
+                <ul class="space-y-3">
+                    <li><a href="#services" class="text-gray-500 hover:text-brand-yellow text-sm transition">Оклейка защитной плёнкой</a></li>
+                    <li><a href="#services" class="text-gray-500 hover:text-brand-yellow text-sm transition">Полировка кузова</a></li>
+                    <li><a href="#services" class="text-gray-500 hover:text-brand-yellow text-sm transition">Химчистка салона</a></li>
+                    <li><a href="#services" class="text-gray-500 hover:text-brand-yellow text-sm transition">Керамика и тонирование</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact summary -->
+            <div>
+                <h4 class="font-display font-bold text-white text-sm mb-4 uppercase tracking-wider">Связь</h4>
+                <ul class="space-y-3">
+                    <li class="flex items-center gap-2 text-gray-500 text-sm">
+                        <i class="fa-solid fa-phone text-brand-yellow text-xs"></i>
+                        <a href="tel:+77028079977" class="hover:text-brand-yellow transition">+7 (702) 807-99-77</a>
+                    </li>
+                    <li class="flex items-center gap-2 text-gray-500 text-sm">
+                        <i class="fa-brands fa-whatsapp text-brand-yellow text-xs"></i>
+                        <a href="https://wa.me/77028079977" class="hover:text-brand-yellow transition">WhatsApp</a>
+                    </li>
+                    <li class="flex items-center gap-2 text-gray-500 text-sm">
+                        <i class="fa-brands fa-instagram text-brand-yellow text-xs"></i>
+                        <a href="https://www.instagram.com/bosston.kz/" class="hover:text-brand-yellow transition">@bosston.kz</a>
+                    </li>
+                    <li class="flex items-center gap-2 text-gray-500 text-sm">
+                        <i class="fa-solid fa-envelope text-brand-yellow text-xs"></i>
+                        <a href="mailto:faizulin_raul@mail.ru" class="hover:text-brand-yellow transition">faizulin_raul@mail.ru</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Bottom bar -->
+        <div class="red-line mb-8"></div>
+        <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+            <p class="text-gray-600 text-xs">
+                &copy; 2026 BossTon Detailing. Все права защищены.
+            </p>
+            <div class="flex items-center gap-2 text-gray-600 text-xs">
+                <span>Разработано с</span>
+                <i class="fa-solid fa-heart text-brand-yellow text-[10px]"></i>
+                <span>для #1 детейлинг-студии Астаны</span>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+<!-- ==================== FLOATING CTA (Mobile) ==================== -->
+<div class="fixed bottom-6 left-4 right-4 z-50 md:hidden">
+    <a href="#booking-form" class="cta-btn w-full bg-brand-yellow hover:bg-brand-yellow-dark text-dark-900 font-display font-bold text-sm py-4 rounded-2xl shadow-2xl shadow-brand-yellow/30 flex items-center justify-center gap-3 animate-pulse-glow">
+        <i class="fa-solid fa-calendar-check"></i>
+        <span>Записаться на осмотр</span>
+    </a>
+</div>
+
+
+<!-- ==================== JAVASCRIPT ==================== -->
+<script>
+    // ===== Navbar scroll effect =====
+    const navbar = document.getElementById('navbar');
+    let lastScroll = 0;
+
+    window.addEventListener('scroll', () => {
+        const currentScroll = window.scrollY;
+        if (currentScroll > 50) {
+            navbar.classList.add('nav-scrolled');
+        } else {
+            navbar.classList.remove('nav-scrolled');
+        }
+        lastScroll = currentScroll;
+    });
+
+
+    // ===== Mobile menu toggle =====
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+        const icon = menuBtn.querySelector('i');
+        if (mobileMenu.classList.contains('hidden')) {
+            icon.className = 'fa-solid fa-bars';
+        } else {
+            icon.className = 'fa-solid fa-xmark';
+        }
+    });
+
+    // Close menu on link click
+    document.querySelectorAll('.mobile-link').forEach(link => {
+        link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            menuBtn.querySelector('i').className = 'fa-solid fa-bars';
+        });
+    });
+
+
+    // ===== Form submission + Toast =====
+    const bookingForm = document.getElementById('booking-form');
+    const toast = document.getElementById('toast');
+
+    bookingForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        const name = document.getElementById('client-name').value.trim();
+        const phone = document.getElementById('client-phone').value.trim();
+        const car = document.getElementById('client-car').value.trim();
+
+        if (!name || !phone || !car) return;
+
+        // UI: блокируем кнопку и показываем спиннер
+        const btn = document.getElementById('submit-btn');
+        const originalHTML = btn.innerHTML;
+        btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> <span>Отправляем...</span>';
+        btn.disabled = true;
+
+        try {
+            const response = await fetch('/api/telegram', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ name, phone, car }),
+            });
+
+            if (response.ok) {
+                bookingForm.reset();
+                showToast();
+            } else {
+                throw new Error(`Server error: ${response.status}`);
+            }
+        } catch (error) {
+            console.error('❌ Ошибка отправки:', error);
+            alert('Произошла ошибка при отправке. Пожалуйста, напишите нам в WhatsApp.');
+        } finally {
+            btn.innerHTML = originalHTML;
+            btn.disabled = false;
+        }
+    });
+
+    function showToast() {
+        toast.classList.add('show');
+        setTimeout(() => hideToast(), 5000);
+    }
+
+    function hideToast() {
+        toast.classList.remove('show');
+    }
+
+
+    // ===== Counter animation =====
+    function animateCounters() {
+        const counters = document.querySelectorAll('.counter-value');
+
+        counters.forEach(counter => {
+            const target = parseFloat(counter.getAttribute('data-target'));
+            const isDecimal = target % 1 !== 0;
+            const duration = 2000;
+            const startTime = performance.now();
+
+            function update(currentTime) {
+                const elapsed = currentTime - startTime;
+                const progress = Math.min(elapsed / duration, 1);
+
+                // Easing function (ease-out cubic)
+                const eased = 1 - Math.pow(1 - progress, 3);
+                const current = eased * target;
+
+                if (isDecimal) {
+                    counter.textContent = current.toFixed(1);
+                } else {
+                    counter.textContent = Math.floor(current).toLocaleString();
+                }
+
+                if (progress < 1) {
+                    requestAnimationFrame(update);
+                } else {
+                    counter.textContent = isDecimal ? target.toFixed(1) : target.toLocaleString();
+                }
+            }
+
+            requestAnimationFrame(update);
+        });
+    }
+
+
+    // ===== Intersection Observer for reveals + counter trigger =====
+    const observerOptions = {
+        threshold: 0.15,
+        rootMargin: '0px 0px -50px 0px'
+    };
+
+    let countersAnimated = false;
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+
+                // Trigger counter animation when stats section is visible
+                if (!countersAnimated && entry.target.closest('#reviews')) {
+                    countersAnimated = true;
+                    animateCounters();
+                }
+
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+
+    // ===== Smooth scroll for anchor links =====
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                const headerOffset = 80;
+                const elementPosition = target.getBoundingClientRect().top;
+                const offsetPosition = elementPosition + window.scrollY - headerOffset;
+
+                window.scrollTo({
+                    top: offsetPosition,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+
+
+    // ===== Phone input formatting =====
+    const phoneInput = document.getElementById('client-phone');
+    phoneInput.addEventListener('input', (e) => {
+        let value = e.target.value.replace(/\D/g, '');
+        if (value.startsWith('8')) value = '7' + value.slice(1);
+        if (value.length > 0 && !value.startsWith('7')) value = '7' + value;
+
+        let formatted = '';
+        if (value.length > 0) formatted = '+' + value.substring(0, 1);
+        if (value.length > 1) formatted += ' (' + value.substring(1, 4);
+        if (value.length > 4) formatted += ') ' + value.substring(4, 7);
+        if (value.length > 7) formatted += '-' + value.substring(7, 9);
+        if (value.length > 9) formatted += '-' + value.substring(9, 11);
+
+        e.target.value = formatted;
+    });
+</script>
+
+</body>
+</html>
